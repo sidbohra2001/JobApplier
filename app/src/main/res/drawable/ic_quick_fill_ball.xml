@@ -1,0 +1,51 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="56"
+    android:viewportHeight="56">
+    <!-- Gradient floating orb -->
+    <path android:pathData="M28,2 A26,26 0 1,0 28,54 A26,26 0 1,0 28,2 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="50"
+                android:endY="50"
+                android:startX="6"
+                android:startY="6"
+                android:type="linear">
+                <item android:color="#0D9488" android:offset="0.0" />
+                <item android:color="#0F766E" android:offset="0.52" />
+                <item android:color="#3730A3" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Frosted outer ring -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,2.5 A25.5,25.5 0 1,0 28,53.5 A25.5,25.5 0 1,0 28,2.5 Z"
+        android:strokeColor="#D9FFFFFF"
+        android:strokeWidth="2" />
+    <!-- Subtle top gloss -->
+    <path
+        android:fillColor="#22FFFFFF"
+        android:pathData="M11,18 C16,9 40,9 45,18 C39,14 17,14 11,18 Z" />
+    <!-- Clipboard body -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M20,17 H36 C37.7,17 39,18.3 39,20 V38 C39,39.7 37.7,41 36,41 H20 C18.3,41 17,39.7 17,38 V20 C17,18.3 18.3,17 20,17 Z" />
+    <!-- Clipboard top clip -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M24,14 H32 C33.1,14 34,14.9 34,16 V19 C34,19.6 33.6,20 33,20 H23 C22.4,20 22,19.6 22,19 V16 C22,14.9 22.9,14 24,14 Z" />
+    <!-- Quick-fill lines inside clipboard -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M22,25.5 H34 M22,30.5 H34 M22,35.5 H29"
+        android:strokeColor="#0F766E"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.6" />
+    <!-- Tiny sparkle at upper-right -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M42.5,12 L43.4,14.6 L46,15.5 L43.4,16.4 L42.5,19 L41.6,16.4 L39,15.5 L41.6,14.6 Z" />
+</vector>

@@ -1,0 +1,75 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Subtle soft drop shadow beneath briefcase -->
+    <path
+        android:fillColor="#30000000"
+        android:pathData="M34,47 H74 C77.5,47 80,49.5 80,53 V74 C80,77.5 77.5,80 74,80 H34 C30.5,80 28,77.5 28,74 V53 C28,49.5 30.5,47 34,47 Z" />
+
+    <!-- Application sheet peeking cleanly out of briefcase -->
+    <path
+        android:fillColor="#D9FBF7"
+        android:pathData="M37,33 C37,30.8 38.8,29 41,29 H60 L67,36 V44 H37 Z" />
+    <!-- Tiny folded corner accent on sheet -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M60,29 L67,36 H62 C60.9,36 60,35.1 60,34 Z" />
+
+    <!-- Precision handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,42 V36.5 C45,34.6 46.6,33 48.5,33 H59.5 C61.4,33 63,34.6 63,36.5 V42"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+
+    <!-- Sculpted briefcase body (crisp gradient white to soft ice) -->
+    <path android:pathData="M33,43 H75 C78.9,43 82,46.1 82,50 V71 C82,74.9 78.9,78 75,78 H33 C29.1,78 26,74.9 26,71 V50 C26,46.1 29.1,43 33,43 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:endX="54"
+                android:endY="78"
+                android:startX="54"
+                android:startY="43"
+                android:type="linear">
+                <item android:color="#FFFFFF" android:offset="0.0" />
+                <item android:color="#E2F7F5" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+
+    <!-- Upper flap contour line for depth -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M28,53 C38,57.8 70,57.8 80,53"
+        android:strokeColor="#220F766E"
+        android:strokeLineCap="round"
+        android:strokeWidth="2.2" />
+
+    <!-- Crisp teal badge circle inside briefcase -->
+    <path
+        android:fillColor="#0F766E"
+        android:pathData="M54,49.5 A12.5,12.5 0 1,0 54,74.5 A12.5,12.5 0 1,0 54,49.5 Z" />
+
+    <!-- Up-right apply / launch arrow inside badge -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49.5,66.5 L58.5,57.5 M52,57.5 H58.5 V64"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+
+    <!-- Bright AI sparkle star top-right (inside safe zone) -->
+    <path
+        android:fillColor="#5EEAD4"
+        android:pathData="M76,24 L77.9,29.1 L83,31 L77.9,32.9 L76,38 L74.1,32.9 L69,31 L74.1,29.1 Z" />
+    <!-- Secondary tiny dot sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M31,28 A2,2 0 1,0 31,32 A2,2 0 1,0 31,28 Z" />
+</vector>

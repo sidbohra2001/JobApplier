@@ -1,0 +1,29 @@
+# Build & IDE artifacts
+.gradle/
+.kotlin/
+build/
+**/build/
+.idea/
+*.iml
+captures/
+*.hprof
+*.log
+.DS_Store
+Thumbs.db
+
+# Local machine & signing secrets (never commit)
+local.properties
+keystore.properties
+*.jks
+*.keystore
+*.p12
+*.apk
+*.aab
+
+# Personal data / runtime exports (never commit)
+/data/
+profile.json
+preferences.json
+cover_letter_template.json
+cover_letter_values.json
+resume.pdf

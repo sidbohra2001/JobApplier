@@ -1,0 +1,31 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Handle -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M45,42 V36.5 C45,34.6 46.6,33 48.5,33 H59.5 C61.4,33 63,34.6 63,36.5 V42"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="4.2" />
+    <!-- Briefcase with circular cutout -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:fillType="evenOdd"
+        android:pathData="M33,43 H75 C78.9,43 82,46.1 82,50 V71 C82,74.9 78.9,78 75,78 H33 C29.1,78 26,74.9 26,71 V50 C26,46.1 29.1,43 33,43 Z M54,49.5 A12.5,12.5 0 1,0 54,74.5 A12.5,12.5 0 1,0 54,49.5 Z" />
+    <!-- Launch arrow inside cutout -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M49.5,66.5 L58.5,57.5 M52,57.5 H58.5 V64"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:strokeWidth="3.2" />
+    <!-- AI sparkle -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M76,24 L77.9,29.1 L83,31 L77.9,32.9 L76,38 L74.1,32.9 L69,31 L74.1,29.1 Z" />
+</vector>

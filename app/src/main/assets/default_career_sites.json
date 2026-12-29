@@ -1,0 +1,1082 @@
+[
+  {
+    "company": "AiPrise",
+    "ats": "ashby",
+    "slug": "aiprise",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/aiprise",
+    "slot": 1
+  },
+  {
+    "company": "Ramp",
+    "ats": "ashby",
+    "slug": "ramp",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/ramp",
+    "slot": 1
+  },
+  {
+    "company": "Sarvam AI",
+    "ats": "ashby",
+    "slug": "sarvam",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/sarvam",
+    "slot": 1
+  },
+  {
+    "company": "Temporal",
+    "ats": "ashby",
+    "slug": "temporal",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/temporal",
+    "slot": 1
+  },
+  {
+    "company": "Block",
+    "ats": "greenhouse",
+    "slug": "block",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/block",
+    "slot": 1
+  },
+  {
+    "company": "Braze",
+    "ats": "greenhouse",
+    "slug": "braze",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/braze",
+    "slot": 1
+  },
+  {
+    "company": "Capco",
+    "ats": "greenhouse",
+    "slug": "capco",
+    "category": "service",
+    "career_url": "https://boards.greenhouse.io/capco",
+    "slot": 1
+  },
+  {
+    "company": "Coinbase",
+    "ats": "greenhouse",
+    "slug": "coinbase",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/coinbase",
+    "slot": 1
+  },
+  {
+    "company": "Coupang",
+    "ats": "greenhouse",
+    "slug": "coupang",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/coupang",
+    "slot": 1
+  },
+  {
+    "company": "Duolingo",
+    "ats": "greenhouse",
+    "slug": "duolingo",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/duolingo",
+    "slot": 1
+  },
+  {
+    "company": "Figma",
+    "ats": "greenhouse",
+    "slug": "figma",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/figma",
+    "slot": 1
+  },
+  {
+    "company": "GitLab",
+    "ats": "greenhouse",
+    "slug": "gitlab",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/gitlab",
+    "slot": 1
+  },
+  {
+    "company": "Glance (InMobi)",
+    "ats": "greenhouse",
+    "slug": "glance",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/glance",
+    "slot": 1
+  },
+  {
+    "company": "InMobi",
+    "ats": "greenhouse",
+    "slug": "inmobi",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/inmobi",
+    "slot": 1
+  },
+  {
+    "company": "Mixpanel",
+    "ats": "greenhouse",
+    "slug": "mixpanel",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/mixpanel",
+    "slot": 1
+  },
+  {
+    "company": "MongoDB",
+    "ats": "greenhouse",
+    "slug": "mongodb",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/mongodb",
+    "slot": 1
+  },
+  {
+    "company": "Netskope",
+    "ats": "greenhouse",
+    "slug": "netskope",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/netskope",
+    "slot": 1
+  },
+  {
+    "company": "Observe.ai",
+    "ats": "greenhouse",
+    "slug": "observeai",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/observeai",
+    "slot": 1
+  },
+  {
+    "company": "Toast",
+    "ats": "greenhouse",
+    "slug": "toast",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/toast",
+    "slot": 1
+  },
+  {
+    "company": "Twilio",
+    "ats": "greenhouse",
+    "slug": "twilio",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/twilio",
+    "slot": 1
+  },
+  {
+    "company": "Yugabyte",
+    "ats": "greenhouse",
+    "slug": "yugabyte",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/yugabyte",
+    "slot": 1
+  },
+  {
+    "company": "FamPay",
+    "ats": "lever",
+    "slug": "fampay",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/fampay",
+    "slot": 1
+  },
+  {
+    "company": "Meesho",
+    "ats": "lever",
+    "slug": "meesho",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/meesho",
+    "slot": 1
+  },
+  {
+    "company": "Bosch",
+    "ats": "smartrecruiters",
+    "slug": "BoschGroup",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/BoschGroup",
+    "slot": 1
+  },
+  {
+    "company": "Freshworks",
+    "ats": "smartrecruiters",
+    "slug": "Freshworks",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/Freshworks",
+    "slot": 1
+  },
+  {
+    "company": "PhonePe",
+    "ats": "smartrecruiters",
+    "slug": "PhonePeLimited",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/PhonePeLimited",
+    "slot": 1
+  },
+  {
+    "company": "BlackRock",
+    "ats": "workday",
+    "slug": "https://blackrock.wd1.myworkdayjobs.com|blackrock|BlackRock_Professional",
+    "category": "product",
+    "career_url": "https://blackrock.wd1.myworkdayjobs.com/BlackRock_Professional",
+    "slot": 1
+  },
+  {
+    "company": "Broadcom",
+    "ats": "workday",
+    "slug": "https://broadcom.wd1.myworkdayjobs.com|broadcom|External_Career",
+    "category": "product",
+    "career_url": "https://broadcom.wd1.myworkdayjobs.com/External_Career",
+    "slot": 1
+  },
+  {
+    "company": "Deutsche Bank",
+    "ats": "workday",
+    "slug": "https://db.wd3.myworkdayjobs.com|db|DBWebsite",
+    "category": "product",
+    "career_url": "https://db.wd3.myworkdayjobs.com/DBWebsite",
+    "slot": 1
+  },
+  {
+    "company": "FICO",
+    "ats": "workday",
+    "slug": "https://fico.wd1.myworkdayjobs.com|fico|External",
+    "category": "product",
+    "career_url": "https://fico.wd1.myworkdayjobs.com/External",
+    "slot": 1
+  },
+  {
+    "company": "PwC",
+    "ats": "workday",
+    "slug": "https://pwc.wd3.myworkdayjobs.com|pwc|Global_Experienced_Careers",
+    "category": "service",
+    "career_url": "https://pwc.wd3.myworkdayjobs.com/Global_Experienced_Careers",
+    "slot": 1
+  },
+  {
+    "company": "Thomson Reuters",
+    "ats": "workday",
+    "slug": "https://thomsonreuters.wd5.myworkdayjobs.com|thomsonreuters|External_Career_Site",
+    "category": "product",
+    "career_url": "https://thomsonreuters.wd5.myworkdayjobs.com/External_Career_Site",
+    "slot": 1
+  },
+  {
+    "company": "TransUnion",
+    "ats": "workday",
+    "slug": "https://transunion.wd5.myworkdayjobs.com|transunion|TransUnion",
+    "category": "product",
+    "career_url": "https://transunion.wd5.myworkdayjobs.com/TransUnion",
+    "slot": 1
+  },
+  {
+    "company": "Walmart",
+    "ats": "workday",
+    "slug": "https://walmart.wd504.myworkdayjobs.com|walmart|WalmartExternal",
+    "category": "product",
+    "career_url": "https://walmart.wd504.myworkdayjobs.com/WalmartExternal",
+    "slot": 1
+  },
+  {
+    "company": "Atlan",
+    "ats": "ashby",
+    "slug": "atlan",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/atlan",
+    "slot": 2
+  },
+  {
+    "company": "ClickHouse",
+    "ats": "ashby",
+    "slug": "clickhouse",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/clickhouse",
+    "slot": 2
+  },
+  {
+    "company": "Ema",
+    "ats": "ashby",
+    "slug": "ema",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/ema",
+    "slot": 2
+  },
+  {
+    "company": "Tekion",
+    "ats": "ashby",
+    "slug": "tekion",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/tekion",
+    "slot": 2
+  },
+  {
+    "company": "Agoda",
+    "ats": "greenhouse",
+    "slug": "agoda",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/agoda",
+    "slot": 2
+  },
+  {
+    "company": "Celigo",
+    "ats": "greenhouse",
+    "slug": "celigo",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/celigo",
+    "slot": 2
+  },
+  {
+    "company": "Databricks",
+    "ats": "greenhouse",
+    "slug": "databricks",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/databricks",
+    "slot": 2
+  },
+  {
+    "company": "Elastic",
+    "ats": "greenhouse",
+    "slug": "elastic",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/elastic",
+    "slot": 2
+  },
+  {
+    "company": "Flexport",
+    "ats": "greenhouse",
+    "slug": "flexport",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/flexport",
+    "slot": 2
+  },
+  {
+    "company": "Glean",
+    "ats": "greenhouse",
+    "slug": "gleanwork",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/gleanwork",
+    "slot": 2
+  },
+  {
+    "company": "Legion",
+    "ats": "greenhouse",
+    "slug": "legion",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/legion",
+    "slot": 2
+  },
+  {
+    "company": "New Relic",
+    "ats": "greenhouse",
+    "slug": "newrelic",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/newrelic",
+    "slot": 2
+  },
+  {
+    "company": "Okta",
+    "ats": "greenhouse",
+    "slug": "okta",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/okta",
+    "slot": 2
+  },
+  {
+    "company": "Payoneer",
+    "ats": "greenhouse",
+    "slug": "payoneer",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/payoneer",
+    "slot": 2
+  },
+  {
+    "company": "Ping Identity",
+    "ats": "greenhouse",
+    "slug": "pingidentity",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/pingidentity",
+    "slot": 2
+  },
+  {
+    "company": "Razorpay",
+    "ats": "greenhouse",
+    "slug": "razorpaysoftwareprivatelimited",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/razorpaysoftwareprivatelimited",
+    "slot": 2
+  },
+  {
+    "company": "Rubrik",
+    "ats": "greenhouse",
+    "slug": "rubrik",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/rubrik",
+    "slot": 2
+  },
+  {
+    "company": "Starburst",
+    "ats": "greenhouse",
+    "slug": "starburst",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/starburst",
+    "slot": 2
+  },
+  {
+    "company": "Turing",
+    "ats": "greenhouse",
+    "slug": "turing",
+    "category": "service",
+    "career_url": "https://boards.greenhouse.io/turing",
+    "slot": 2
+  },
+  {
+    "company": "Valtech",
+    "ats": "greenhouse",
+    "slug": "valtech",
+    "category": "service",
+    "career_url": "https://boards.greenhouse.io/valtech",
+    "slot": 2
+  },
+  {
+    "company": "Hevo Data",
+    "ats": "lever",
+    "slug": "hevodata",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/hevodata",
+    "slot": 2
+  },
+  {
+    "company": "Outreach",
+    "ats": "lever",
+    "slug": "outreach",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/outreach",
+    "slot": 2
+  },
+  {
+    "company": "Palantir",
+    "ats": "lever",
+    "slug": "palantir",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/palantir",
+    "slot": 2
+  },
+  {
+    "company": "Endava",
+    "ats": "smartrecruiters",
+    "slug": "endava",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/endava",
+    "slot": 2
+  },
+  {
+    "company": "Sopra Steria",
+    "ats": "smartrecruiters",
+    "slug": "SopraSteria1",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/SopraSteria1",
+    "slot": 2
+  },
+  {
+    "company": "Wise",
+    "ats": "smartrecruiters",
+    "slug": "Wise",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/Wise",
+    "slot": 2
+  },
+  {
+    "company": "Cigna / Evernorth",
+    "ats": "workday",
+    "slug": "https://cigna.wd5.myworkdayjobs.com|cigna|cignacareers",
+    "category": "product",
+    "career_url": "https://cigna.wd5.myworkdayjobs.com/cignacareers",
+    "slot": 2
+  },
+  {
+    "company": "Expedia Group",
+    "ats": "workday",
+    "slug": "https://expedia.wd108.myworkdayjobs.com|expedia|search",
+    "category": "product",
+    "career_url": "https://expedia.wd108.myworkdayjobs.com/search",
+    "slot": 2
+  },
+  {
+    "company": "FactSet",
+    "ats": "workday",
+    "slug": "https://factset.wd108.myworkdayjobs.com|factset|FACTSETCAREERS",
+    "category": "product",
+    "career_url": "https://factset.wd108.myworkdayjobs.com/FACTSETCAREERS",
+    "slot": 2
+  },
+  {
+    "company": "Fidelity Investments",
+    "ats": "workday",
+    "slug": "https://fmr.wd1.myworkdayjobs.com|fmr|FidelityCareers",
+    "category": "product",
+    "career_url": "https://fmr.wd1.myworkdayjobs.com/FidelityCareers",
+    "slot": 2
+  },
+  {
+    "company": "Fiserv",
+    "ats": "workday",
+    "slug": "https://fiserv.wd5.myworkdayjobs.com|fiserv|EXT",
+    "category": "product",
+    "career_url": "https://fiserv.wd5.myworkdayjobs.com/EXT",
+    "slot": 2
+  },
+  {
+    "company": "S&P Global",
+    "ats": "workday",
+    "slug": "https://spgi.wd5.myworkdayjobs.com|spgi|SPGI_Careers",
+    "category": "product",
+    "career_url": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers",
+    "slot": 2
+  },
+  {
+    "company": "Target",
+    "ats": "workday",
+    "slug": "https://target.wd5.myworkdayjobs.com|target|targetcareers",
+    "category": "product",
+    "career_url": "https://target.wd5.myworkdayjobs.com/targetcareers",
+    "slot": 2
+  },
+  {
+    "company": "Workday",
+    "ats": "workday",
+    "slug": "https://workday.wd5.myworkdayjobs.com|workday|Workday",
+    "category": "product",
+    "career_url": "https://workday.wd5.myworkdayjobs.com/Workday",
+    "slot": 2
+  },
+  {
+    "company": "Kong",
+    "ats": "ashby",
+    "slug": "kong",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/kong",
+    "slot": 3
+  },
+  {
+    "company": "Notion",
+    "ats": "ashby",
+    "slug": "notion",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/notion",
+    "slot": 3
+  },
+  {
+    "company": "Oscilar",
+    "ats": "ashby",
+    "slug": "oscilar",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/oscilar",
+    "slot": 3
+  },
+  {
+    "company": "Thoughtworks",
+    "ats": "ashby",
+    "slug": "thoughtworks",
+    "category": "service",
+    "career_url": "https://jobs.ashbyhq.com/thoughtworks",
+    "slot": 3
+  },
+  {
+    "company": "Adyen",
+    "ats": "greenhouse",
+    "slug": "adyen",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/adyen",
+    "slot": 3
+  },
+  {
+    "company": "Alpaca",
+    "ats": "greenhouse",
+    "slug": "alpaca",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/alpaca",
+    "slot": 3
+  },
+  {
+    "company": "Appian",
+    "ats": "greenhouse",
+    "slug": "appian",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/appian",
+    "slot": 3
+  },
+  {
+    "company": "Cloudflare",
+    "ats": "greenhouse",
+    "slug": "cloudflare",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/cloudflare",
+    "slot": 3
+  },
+  {
+    "company": "Dropbox",
+    "ats": "greenhouse",
+    "slug": "dropbox",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/dropbox",
+    "slot": 3
+  },
+  {
+    "company": "Equal Experts",
+    "ats": "greenhouse",
+    "slug": "equalexperts",
+    "category": "service",
+    "career_url": "https://boards.greenhouse.io/equalexperts",
+    "slot": 3
+  },
+  {
+    "company": "Grafana Labs",
+    "ats": "greenhouse",
+    "slug": "grafanalabs",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/grafanalabs",
+    "slot": 3
+  },
+  {
+    "company": "project44",
+    "ats": "greenhouse",
+    "slug": "project44",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/project44",
+    "slot": 3
+  },
+  {
+    "company": "Roblox",
+    "ats": "greenhouse",
+    "slug": "roblox",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/roblox",
+    "slot": 3
+  },
+  {
+    "company": "Samsara",
+    "ats": "greenhouse",
+    "slug": "samsara",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/samsara",
+    "slot": 3
+  },
+  {
+    "company": "Smartsheet",
+    "ats": "greenhouse",
+    "slug": "smartsheet",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/smartsheet",
+    "slot": 3
+  },
+  {
+    "company": "Stripe",
+    "ats": "greenhouse",
+    "slug": "stripe",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/stripe",
+    "slot": 3
+  },
+  {
+    "company": "Wiz",
+    "ats": "greenhouse",
+    "slug": "wizinc",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/wizinc",
+    "slot": 3
+  },
+  {
+    "company": "Zeta Global",
+    "ats": "greenhouse",
+    "slug": "zetaglobal",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/zetaglobal",
+    "slot": 3
+  },
+  {
+    "company": "Zinier",
+    "ats": "greenhouse",
+    "slug": "zinier",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/zinier",
+    "slot": 3
+  },
+  {
+    "company": "Zscaler",
+    "ats": "greenhouse",
+    "slug": "zscaler",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/zscaler",
+    "slot": 3
+  },
+  {
+    "company": "Mindtickle",
+    "ats": "lever",
+    "slug": "mindtickle",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/mindtickle",
+    "slot": 3
+  },
+  {
+    "company": "Paytm",
+    "ats": "lever",
+    "slug": "paytm",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/paytm",
+    "slot": 3
+  },
+  {
+    "company": "ShyftLabs",
+    "ats": "lever",
+    "slug": "shyftlabs",
+    "category": "service",
+    "career_url": "https://jobs.lever.co/shyftlabs",
+    "slot": 3
+  },
+  {
+    "company": "Continental",
+    "ats": "smartrecruiters",
+    "slug": "Continental",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/Continental",
+    "slot": 3
+  },
+  {
+    "company": "Entain",
+    "ats": "smartrecruiters",
+    "slug": "Entain",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/Entain",
+    "slot": 3
+  },
+  {
+    "company": "Sutherland",
+    "ats": "smartrecruiters",
+    "slug": "Sutherland",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/Sutherland",
+    "slot": 3
+  },
+  {
+    "company": "Adobe",
+    "ats": "workday",
+    "slug": "https://adobe.wd5.myworkdayjobs.com|adobe|external_experienced",
+    "category": "product",
+    "career_url": "https://adobe.wd5.myworkdayjobs.com/external_experienced",
+    "slot": 3
+  },
+  {
+    "company": "Barclays",
+    "ats": "workday",
+    "slug": "https://barclays.wd3.myworkdayjobs.com|barclays|External_Career_Site_Barclays",
+    "category": "product",
+    "career_url": "https://barclays.wd3.myworkdayjobs.com/External_Career_Site_Barclays",
+    "slot": 3
+  },
+  {
+    "company": "Equifax",
+    "ats": "workday",
+    "slug": "https://equifax.wd5.myworkdayjobs.com|equifax|External",
+    "category": "product",
+    "career_url": "https://equifax.wd5.myworkdayjobs.com/External",
+    "slot": 3
+  },
+  {
+    "company": "FIS (Fidelity National Information Services)",
+    "ats": "workday",
+    "slug": "https://fis.wd5.myworkdayjobs.com|fis|SearchJobs",
+    "category": "product",
+    "career_url": "https://fis.wd5.myworkdayjobs.com/SearchJobs",
+    "slot": 3
+  },
+  {
+    "company": "London Stock Exchange Group (LSEG)",
+    "ats": "workday",
+    "slug": "https://lseg.wd3.myworkdayjobs.com|lseg|Careers",
+    "category": "product",
+    "career_url": "https://lseg.wd3.myworkdayjobs.com/Careers",
+    "slot": 3
+  },
+  {
+    "company": "Mastercard",
+    "ats": "workday",
+    "slug": "https://mastercard.wd1.myworkdayjobs.com|mastercard|CorporateCareers",
+    "category": "product",
+    "career_url": "https://mastercard.wd1.myworkdayjobs.com/CorporateCareers",
+    "slot": 3
+  },
+  {
+    "company": "Visa",
+    "ats": "workday",
+    "slug": "https://visa.wd5.myworkdayjobs.com|visa|Visa",
+    "category": "product",
+    "career_url": "https://visa.wd5.myworkdayjobs.com/Visa",
+    "slot": 3
+  },
+  {
+    "company": "Worldpay",
+    "ats": "workday",
+    "slug": "https://worldpay.wd5.myworkdayjobs.com|worldpay|Worldpay_External_Careers_Site",
+    "category": "product",
+    "career_url": "https://worldpay.wd5.myworkdayjobs.com/Worldpay_External_Careers_Site",
+    "slot": 3
+  },
+  {
+    "company": "OpenAI",
+    "ats": "ashby",
+    "slug": "openai",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/openai",
+    "slot": 4
+  },
+  {
+    "company": "Perplexity",
+    "ats": "ashby",
+    "slug": "perplexity",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/perplexity",
+    "slot": 4
+  },
+  {
+    "company": "PlayPower Labs",
+    "ats": "ashby",
+    "slug": "playpowerlabs",
+    "category": "product",
+    "career_url": "https://jobs.ashbyhq.com/playpowerlabs",
+    "slot": 4
+  },
+  {
+    "company": "Airbnb",
+    "ats": "greenhouse",
+    "slug": "airbnb",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/airbnb",
+    "slot": 4
+  },
+  {
+    "company": "Anthropic",
+    "ats": "greenhouse",
+    "slug": "anthropic",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/anthropic",
+    "slot": 4
+  },
+  {
+    "company": "Chainguard",
+    "ats": "greenhouse",
+    "slug": "chainguard",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/chainguard",
+    "slot": 4
+  },
+  {
+    "company": "Cockroach Labs",
+    "ats": "greenhouse",
+    "slug": "cockroachlabs",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/cockroachlabs",
+    "slot": 4
+  },
+  {
+    "company": "Datadog",
+    "ats": "greenhouse",
+    "slug": "datadog",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/datadog",
+    "slot": 4
+  },
+  {
+    "company": "Druva",
+    "ats": "greenhouse",
+    "slug": "druva",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/druva",
+    "slot": 4
+  },
+  {
+    "company": "Fivetran",
+    "ats": "greenhouse",
+    "slug": "fivetran",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/fivetran",
+    "slot": 4
+  },
+  {
+    "company": "Groww",
+    "ats": "greenhouse",
+    "slug": "groww",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/groww",
+    "slot": 4
+  },
+  {
+    "company": "HighRadius",
+    "ats": "greenhouse",
+    "slug": "highradius",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/highradius",
+    "slot": 4
+  },
+  {
+    "company": "LaunchDarkly",
+    "ats": "greenhouse",
+    "slug": "launchdarkly",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/launchdarkly",
+    "slot": 4
+  },
+  {
+    "company": "Neo4j",
+    "ats": "greenhouse",
+    "slug": "neo4j",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/neo4j",
+    "slot": 4
+  },
+  {
+    "company": "PubMatic",
+    "ats": "greenhouse",
+    "slug": "pubmatic",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/pubmatic",
+    "slot": 4
+  },
+  {
+    "company": "Pure Storage",
+    "ats": "greenhouse",
+    "slug": "purestorage",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/purestorage",
+    "slot": 4
+  },
+  {
+    "company": "SingleStore",
+    "ats": "greenhouse",
+    "slug": "singlestore",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/singlestore",
+    "slot": 4
+  },
+  {
+    "company": "Sumo Logic",
+    "ats": "greenhouse",
+    "slug": "sumologic",
+    "category": "product",
+    "career_url": "https://boards.greenhouse.io/sumologic",
+    "slot": 4
+  },
+  {
+    "company": "Zinnov",
+    "ats": "greenhouse",
+    "slug": "zinnov",
+    "category": "service",
+    "career_url": "https://boards.greenhouse.io/zinnov",
+    "slot": 4
+  },
+  {
+    "company": "Coupa",
+    "ats": "lever",
+    "slug": "coupa",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/coupa",
+    "slot": 4
+  },
+  {
+    "company": "CRED",
+    "ats": "lever",
+    "slug": "cred",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/cred",
+    "slot": 4
+  },
+  {
+    "company": "Zeta",
+    "ats": "lever",
+    "slug": "zeta",
+    "category": "product",
+    "career_url": "https://jobs.lever.co/zeta",
+    "slot": 4
+  },
+  {
+    "company": "Eurofins",
+    "ats": "smartrecruiters",
+    "slug": "Eurofins",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/Eurofins",
+    "slot": 4
+  },
+  {
+    "company": "Experian",
+    "ats": "smartrecruiters",
+    "slug": "Experian",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/Experian",
+    "slot": 4
+  },
+  {
+    "company": "Iris Software",
+    "ats": "smartrecruiters",
+    "slug": "irissoftware",
+    "category": "service",
+    "career_url": "https://careers.smartrecruiters.com/irissoftware",
+    "slot": 4
+  },
+  {
+    "company": "Western Digital",
+    "ats": "smartrecruiters",
+    "slug": "WesternDigital",
+    "category": "product",
+    "career_url": "https://careers.smartrecruiters.com/WesternDigital",
+    "slot": 4
+  },
+  {
+    "company": "Amadeus",
+    "ats": "workday",
+    "slug": "https://amadeus.wd502.myworkdayjobs.com|amadeus|jobs",
+    "category": "product",
+    "career_url": "https://amadeus.wd502.myworkdayjobs.com/jobs",
+    "slot": 4
+  },
+  {
+    "company": "Capital One",
+    "ats": "workday",
+    "slug": "https://capitalone.wd12.myworkdayjobs.com|capitalone|Capital_One",
+    "category": "product",
+    "career_url": "https://capitalone.wd12.myworkdayjobs.com/Capital_One",
+    "slot": 4
+  },
+  {
+    "company": "Global Payments",
+    "ats": "workday",
+    "slug": "https://tsys.wd1.myworkdayjobs.com|tsys|TSYS",
+    "category": "product",
+    "career_url": "https://tsys.wd1.myworkdayjobs.com/TSYS",
+    "slot": 4
+  },
+  {
+    "company": "Lowe's India",
+    "ats": "workday",
+    "slug": "https://lowes.wd5.myworkdayjobs.com|lowes|LWS_External_CS",
+    "category": "product",
+    "career_url": "https://lowes.wd5.myworkdayjobs.com/LWS_External_CS",
+    "slot": 4
+  },
+  {
+    "company": "NVIDIA",
+    "ats": "workday",
+    "slug": "https://nvidia.wd5.myworkdayjobs.com|nvidia|NVIDIAExternalCareerSite",
+    "category": "product",
+    "career_url": "https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite",
+    "slot": 4
+  },
+  {
+    "company": "PayPal",
+    "ats": "workday",
+    "slug": "https://paypal.wd1.myworkdayjobs.com|paypal|jobs",
+    "category": "product",
+    "career_url": "https://paypal.wd1.myworkdayjobs.com/jobs",
+    "slot": 4
+  },
+  {
+    "company": "Salesforce",
+    "ats": "workday",
+    "slug": "https://salesforce.wd12.myworkdayjobs.com|salesforce|External_Career_Site",
+    "category": "product",
+    "career_url": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site",
+    "slot": 4
+  }
+]

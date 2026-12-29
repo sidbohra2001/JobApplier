@@ -1,4 +1,10 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">JobApplier</string>
+    <string name="widget_match_pulse_label">Match Pulse &amp; Sync</string>
+    <string name="widget_match_pulse_desc">Live Ready/Applied/Skipped counts, last scan time, next auto-sync, and 1-tap Sync.</string>
+    <string name="widget_top_matches_label">Top Ready Matches</string>
+    <string name="widget_top_matches_desc">Your highest-scoring Ready jobs with direct deep links.</string>
+    <string name="widget_quick_actions_label">Quick Actions</string>
+    <string name="widget_quick_actions_desc">1-tap Sync, Score Link, Quick-Fill Ball, and Cover Letter shortcuts.</string>
 </resources>

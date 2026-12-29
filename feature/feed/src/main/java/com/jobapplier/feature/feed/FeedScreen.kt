@@ -61,6 +61,7 @@ import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableIntStateOf
 import androidx.compose.runtime.mutableStateOf
@@ -123,6 +124,10 @@ fun FeedScreen(
     onClearDraftedAnswers: () -> Unit,
     onClearMessage: () -> Unit,
     onOpenSettings: () -> Unit,
+    deepLinkStatus: JobStatus? = null,
+    deepLinkJobId: Long = -1L,
+    deepLinkOpenAddDialog: Boolean = false,
+    onDeepLinkConsumed: () -> Unit = {},
     modifier: Modifier = Modifier
 ) {
     val context = LocalContext.current
@@ -134,6 +139,27 @@ fun FeedScreen(
     var showCompaniesSheet by remember { mutableStateOf(false) }
     var showAddCompanyDialog by remember { mutableStateOf(false) }
     var detailJob by remember { mutableStateOf<JobRecord?>(null) }
+
+    LaunchedEffect(deepLinkStatus, deepLinkJobId, deepLinkOpenAddDialog, state.jobs) {
+        if (deepLinkStatus != null) {
+            selectedStatus = deepLinkStatus
+            selectedSlot = 0
+        }
+        if (deepLinkOpenAddDialog) {
+            showAddDialog = true
+        }
+        if (deepLinkJobId > 0L) {
+            val found = state.jobs.firstOrNull { it.id == deepLinkJobId }
+            if (found != null) {
+                detailJob = found
+                onDeepLinkConsumed()
+            } else if (state.jobs.isNotEmpty()) {
+                onDeepLinkConsumed()
+            }
+        } else if (deepLinkStatus != null || deepLinkOpenAddDialog) {
+            onDeepLinkConsumed()
+        }
+    }
 
     val slotByJobId = remember(state.jobs, state.careerSites) {
         state.jobs.associate { job -> job.id to resolveJobSlot(job, state.careerSites) }

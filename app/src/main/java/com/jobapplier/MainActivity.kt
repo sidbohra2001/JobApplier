@@ -69,6 +69,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.jobapplier.core.model.CompanyResolveState
 import com.jobapplier.core.model.JobFormatters
+import com.jobapplier.core.model.JobStatus
 import com.jobapplier.core.model.ResolveOutcome
 import com.jobapplier.core.model.ThemeMode
 import com.jobapplier.core.ui.AmbientBackdrop
@@ -80,6 +81,7 @@ import com.jobapplier.feature.browser.PersistentBrowserScreen
 import com.jobapplier.feature.docs.DocsScreen
 import com.jobapplier.feature.feed.FeedScreen
 import com.jobapplier.feature.settings.SettingsScreen
+import com.jobapplier.widget.WidgetIntents
 
 enum class AppTab(val label: String, val selectedIcon: ImageVector, val unselectedIcon: ImageVector) {
     FEED("Jobs", Icons.Rounded.Work, Icons.Outlined.WorkOutline),
@@ -90,11 +92,21 @@ enum class AppTab(val label: String, val selectedIcon: ImageVector, val unselect
 
 class MainActivity : ComponentActivity() {
     private var sharedVm: MainViewModel? = null
+    private var widgetDeepLinkCallback: ((WidgetDeepLink) -> Unit)? = null
+
+    data class WidgetDeepLink(
+        val tab: AppTab = AppTab.FEED,
+        val status: JobStatus? = null,
+        val openJobId: Long = -1L,
+        val openAddJob: Boolean = false,
+        val promptOverlay: Boolean = false
+    )
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = application as JobApplierApp
+        val initialWidgetLink = parseWidgetDeepLink(intent)
         setContent {
             val vm: MainViewModel = viewModel(factory = MainViewModel.Factory(app.container))
             sharedVm = vm
@@ -120,7 +132,11 @@ class MainActivity : ComponentActivity() {
             }
 
             JobApplierTheme(themeMode = settings.themeMode) {
-                JobApplierRoot(viewModel = vm)
+                JobApplierRoot(
+                    viewModel = vm,
+                    initialWidgetLink = initialWidgetLink,
+                    registerDeepLinkReceiver = { cb -> widgetDeepLinkCallback = cb }
+                )
             }
         }
     }
@@ -129,6 +145,20 @@ class MainActivity : ComponentActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         sharedVm?.let { handleIncomingShareIntent(intent, it) }
+        parseWidgetDeepLink(intent)?.let { widgetDeepLinkCallback?.invoke(it) }
+    }
+
+    private fun parseWidgetDeepLink(intent: Intent?): WidgetDeepLink? {
+        if (intent?.action != WidgetIntents.ACTION_DEEP_LINK) return null
+        val tabName = intent.getStringExtra(WidgetIntents.EXTRA_TARGET_TAB) ?: "FEED"
+        val tab = runCatching { AppTab.valueOf(tabName) }.getOrDefault(AppTab.FEED)
+        val statusName = intent.getStringExtra(WidgetIntents.EXTRA_TARGET_STATUS)
+        val status = statusName?.let { runCatching { JobStatus.valueOf(it) }.getOrNull() }
+        val openJobId = intent.getLongExtra(WidgetIntents.EXTRA_OPEN_JOB_ID, -1L)
+        val openAddJob = intent.getBooleanExtra(WidgetIntents.EXTRA_OPEN_ADD_JOB, false)
+        val promptOverlay = intent.getBooleanExtra(WidgetIntents.EXTRA_PROMPT_OVERLAY, false)
+        intent.action = null
+        return WidgetDeepLink(tab, status, openJobId, openAddJob, promptOverlay)
     }
 
     private fun handleIncomingShareIntent(intent: Intent?, vm: MainViewModel) {
@@ -143,7 +173,11 @@ class MainActivity : ComponentActivity() {
 }
 
 @Composable
-private fun JobApplierRoot(viewModel: MainViewModel) {
+private fun JobApplierRoot(
+    viewModel: MainViewModel,
+    initialWidgetLink: MainActivity.WidgetDeepLink? = null,
+    registerDeepLinkReceiver: ((MainActivity.WidgetDeepLink) -> Unit) -> Unit = {}
+) {
     val context = LocalContext.current
     val view = LocalView.current
     var activeTab by rememberSaveable { mutableStateOf(AppTab.FEED) }
@@ -156,6 +190,24 @@ private fun JobApplierRoot(viewModel: MainViewModel) {
     val clPrefill by viewModel.pendingCoverLetterPrefill.collectAsStateWithLifecycle()
     val resolveState by viewModel.companyResolveState.collectAsStateWithLifecycle()
     var overlayPromptUrl by remember { mutableStateOf<String?>(null) }
+    var deepLinkStatus by remember { mutableStateOf<JobStatus?>(null) }
+    var deepLinkJobId by remember { mutableStateOf(-1L) }
+    var deepLinkOpenAdd by remember { mutableStateOf(false) }
+
+    fun applyWidgetLink(link: MainActivity.WidgetDeepLink) {
+        activeTab = link.tab
+        deepLinkStatus = link.status
+        deepLinkJobId = link.openJobId
+        deepLinkOpenAdd = link.openAddJob
+        if (link.promptOverlay) {
+            overlayPromptUrl = ""
+        }
+    }
+
+    LaunchedEffect(Unit) {
+        registerDeepLinkReceiver(::applyWidgetLink)
+        initialWidgetLink?.let(::applyWidgetLink)
+    }
 
     fun openExternalUrl(url: String) {
         if (JobFormatters.isSafeWebUrl(url)) {
@@ -208,7 +260,15 @@ private fun JobApplierRoot(viewModel: MainViewModel) {
                     onDraftAnswers = viewModel::draftScreeningAnswers,
                     onClearDraftedAnswers = viewModel::clearDraftedAnswers,
                     onClearMessage = viewModel::clearMessage,
-                    onOpenSettings = { activeTab = AppTab.SETTINGS }
+                    onOpenSettings = { activeTab = AppTab.SETTINGS },
+                    deepLinkStatus = deepLinkStatus,
+                    deepLinkJobId = deepLinkJobId,
+                    deepLinkOpenAddDialog = deepLinkOpenAdd,
+                    onDeepLinkConsumed = {
+                        deepLinkStatus = null
+                        deepLinkJobId = -1L
+                        deepLinkOpenAdd = false
+                    }
                 )
 
                 AppTab.BROWSER -> PersistentBrowserScreen(
@@ -358,9 +418,9 @@ private fun JobApplierRoot(viewModel: MainViewModel) {
                 TextButton(
                     onClick = {
                         overlayPromptUrl = null
-                        openExternalUrl(pending)
+                        if (pending.isNotBlank()) openExternalUrl(pending)
                     }
-                ) { Text("Open Browser Only") }
+                ) { Text(if (pending.isNotBlank()) "Open Browser Only" else "Cancel") }
             }
         )
     }

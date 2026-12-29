@@ -19,6 +19,7 @@ import androidx.work.PeriodicWorkRequestBuilder
 import androidx.work.WorkManager
 import androidx.work.WorkerParameters
 import com.jobapplier.core.model.SyncMode
+import com.jobapplier.widget.WidgetUpdater
 import kotlinx.coroutines.flow.first
 import java.util.concurrent.TimeUnit
 
@@ -52,11 +53,16 @@ class AutoSyncWorker(
     params: WorkerParameters
 ) : CoroutineWorker(appContext, params) {
 
+    companion object {
+        const val KEY_FORCE_SYNC = "force_sync"
+    }
+
     override suspend fun doWork(): Result {
         val app = applicationContext as? JobApplierApp ?: return Result.failure()
         val container = app.container
         val currentSettings = container.settingsStore.settings.first()
-        if (currentSettings.syncMode != SyncMode.AUTO) {
+        val forcedFromWidget = inputData.getBoolean(KEY_FORCE_SYNC, false)
+        if (!forcedFromWidget && currentSettings.syncMode != SyncMode.AUTO) {
             return Result.success()
         }
 
@@ -73,9 +79,12 @@ class AutoSyncWorker(
             )
             val now = System.currentTimeMillis()
             container.settingsStore.recordSyncCompleted(slot = slot, timeMs = now)
-            container.settingsStore.setNextAutoSyncTimeMs(
-                now + currentSettings.syncIntervalHours.coerceIn(1, 48) * 3_600_000L
-            )
+            if (currentSettings.syncMode == SyncMode.AUTO) {
+                container.settingsStore.setNextAutoSyncTimeMs(
+                    now + currentSettings.syncIntervalHours.coerceIn(1, 48) * 3_600_000L
+                )
+            }
+            WidgetUpdater.updateAllWidgets(applicationContext)
             if (summary.readyForReview > 0) {
                 postMatchNotification(applicationContext, summary.readyForReview, slot)
             }

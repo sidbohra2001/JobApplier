@@ -10,9 +10,10 @@
 -keep class com.google.gson.** { *; }
 -dontwarn com.google.gson.**
 
-# WorkManager & foreground overlay service (instantiated by reflection)
+# WorkManager, overlay service & home-screen widgets (instantiated by reflection)
 -keep class com.jobapplier.AutoSyncWorker { *; }
 -keep class com.jobapplier.FloatingQuickFillService { *; }
+-keep class com.jobapplier.widget.** { *; }
 
 # Room database & entities
 -keep class * extends androidx.room.RoomDatabase { *; }

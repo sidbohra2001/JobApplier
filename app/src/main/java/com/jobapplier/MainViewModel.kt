@@ -21,6 +21,7 @@ import com.jobapplier.core.model.SyncMode
 import com.jobapplier.core.model.ThemeMode
 import com.jobapplier.feature.docs.CoverLetterPrefill
 import com.jobapplier.feature.feed.FeedUiState
+import com.jobapplier.widget.WidgetUpdater
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
@@ -65,6 +66,7 @@ class MainViewModel(private val container: AppContainer) : ViewModel() {
         viewModelScope.launch {
             container.jobRepository.jobs.collect { list ->
                 _feedState.update { it.copy(jobs = list) }
+                WidgetUpdater.requestUpdate(container.application)
             }
         }
         viewModelScope.launch {
@@ -89,6 +91,7 @@ class MainViewModel(private val container: AppContainer) : ViewModel() {
                         System.currentTimeMillis() + s.syncIntervalHours.coerceIn(1, 48) * 3_600_000L
                     )
                 }
+                WidgetUpdater.requestUpdate(container.application)
             }
         }
     }

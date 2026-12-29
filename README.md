@@ -16,6 +16,7 @@ Standalone Kotlin + Jetpack Compose companion app inspired by `job-applier` — 
 - **Persistent In-App Browser (LinkedIn / Naukri / ATS):** Keeps login cookies private on-device, preserves matching WebView UA/Client Hints, handles 2FA popup redirects, includes Desktop/Mobile toggle & recovery banner, blocks native app deep links, offers explicit 1-tap **`Score Page`** (zero background scraping), and renders one-tap profile copy chips.
 - **Minimized Form-Based Settings:** All Settings sections start collapsed to prevent accidental edits, use structured form inputs instead of raw JSON text boxes, and seamlessly accept both **flat Android** and **nested Python `job-applier`** JSON imports (`profile.json`, `preferences.json`) with UTF-8 BOM tolerance.
 - **Android Share Sheet, Light/Dark Theme & Custom Icons:** Share job URLs/JD text directly into JobApplier, full light + AMOLED dark contrast, custom adaptive/monochrome launcher icon, and hardware-backed **Android Keystore (AES-256-GCM)** encryption for `GEMINI_API_KEY`.
+- **Home-Screen Widgets (Adaptive Light/Dark):** **Match Pulse & Sync** (counts, scan timing, 1-tap Sync, deep-linked tiles), **Top Ready Matches** (top 3 highest-scoring roles opening directly to their detail sheet), and **Quick Actions** (Sync, Score Link, Quick-Fill Ball, Docs/Cover Letter).
 
 ## Build & Test
 ```powershell

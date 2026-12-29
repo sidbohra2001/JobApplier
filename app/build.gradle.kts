@@ -12,7 +12,7 @@ val keystoreProps = Properties().apply {
     }
 }
 
-val appVersionName = "1.0.0"
+val appVersionName = "1.1.0"
 
 base {
     archivesName.set("JobApplier-v$appVersionName")
@@ -26,7 +26,7 @@ android {
         applicationId = "com.jobapplier"
         minSdk = 26
         targetSdk = 36
-        versionCode = 1
+        versionCode = 2
         versionName = appVersionName
     }
 
